@@ -10,6 +10,10 @@ Welcome to the extazuredevops wiki!
 <details>
 <summary>My top THINGS-TO-RANK</summary>
 
-YOUR TABLE
+| Rank | THING-TO-RANK |
+|-----:|---------------|
+|     1|               |
+|     2|               |
+|     3|               |
 
 </details>
